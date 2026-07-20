@@ -1,0 +1,6 @@
+{
+  "name": "Hospital Management Dashboard Presentation",
+  "description": "An interactive, premium 7-slide presentation deck designed in a modern medical style to analyze the hospital management dashboard metrics using advanced visualizations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
